@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+__pycache__/
+
+# Credentials and secrets
+.env
+credentials.json
+token.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# System files
+.DS_Store
+Thumbs.db
